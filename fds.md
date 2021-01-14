@@ -10,3 +10,5 @@
 
  最新地址三：fuli24.lv
 ### end
+
+<a href="https://www.51.la/?21041955" target="_blank"><img alt="" src="https://ia.51.la/go1?id=21041955&pvFlag=1" style="border:none" /></a>
